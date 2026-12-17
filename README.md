@@ -1,35 +1,35 @@
-# Hola, soy Raúl Cabrera 👋
+# Hi, I'm Raúl Cabrera 👋
 
-**Desarrollador de Software & Analista de Datos en formación** enfocado en construir soluciones prácticas, automatización de sistemas y resolución de problemas algorítmicos.
+**Software Developer & Aspiring Data Analyst** focused on building practical solutions, systems automation, and algorithmic problem-solving.
 
 ---
 
-### 🚀 Repositorios destacados
+### 🚀 Featured Repositories
 
-| Repositorio | Enfoque | Lenguajes / Tracks |
+| Repository | Focus | Languages / Tracks |
 | :--- | :--- | :--- |
-| **[`my-coding-challenges`](https://github.com/RaulC0007/my-coding-challenges)** | Desarrollo de software, algoritmos y estructuras de datos | `JavaScript` `TypeScript` `Python` `Java` `PHP` `Ruby` `Go` |
-| **[`data-infra-solutions`](https://github.com/RaulC0007/data-infra-solutions)** | Datos, automatización de sistemas y bajo nivel | `SQLite` `R` `PowerShell` `Rust` `Visual Basic` `Go` |
+| **[`my-coding-challenges`](https://github.com/RaulC0007/my-coding-challenges)** | Software development, algorithms & data structures | `JavaScript` `TypeScript` `Python` `Java` `PHP` `Ruby` `Go` |
+| **[`data-infra-solutions`](https://github.com/RaulC0007/data-infra-solutions)** | Data manipulation, system automation & low-level programming | `SQLite` `R` `PowerShell` `Rust` `Visual Basic` `Go` |
 
 ---
 
-### 🛠️ Stack tecnológico
+### 🛠️ Tech Stack
 
-* **Datos & BI:** SQL / SQLite, R, Python (Jupyter Notebooks), Excel / Google Sheets
-* **Desarrollo Web & Backend:** JavaScript, TypeScript, Node.js, PHP, Java, Ruby
-* **Sistemas & Automatización:** PowerShell, Go, Rust, Visual Basic .NET
-* **Herramientas:** Git, GitHub, Jest, Exercism CLI
-
----
-
-### 📊 Actividad en GitHub
-
-![Estadísticas de GitHub de Raúl](https://github-readme-stats.vercel.app/api?username=RaulC0007&show_icons=true&theme=github_dark&hide_border=true)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=RaulC0007&layout=compact&theme=github_dark&hide_border=true)
+* **Data & BI:** SQL / SQLite, R, Python (Jupyter Notebooks), Excel / Google Sheets
+* **Web & Backend Development:** JavaScript, TypeScript, Node.js, PHP, Java, Ruby
+* **Systems & Automation:** PowerShell, Go, Rust, Visual Basic .NET
+* **Tools:** Git, GitHub, Jest, Exercism CLI
 
 ---
 
-### 📫 Contacto
+### 📊 GitHub Activity
+
+![Raúl's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RaulC0007&show_icons=true&theme=github_dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RaulC0007&layout=compact&theme=github_dark&hide_border=true)
+
+---
+
+### 📫 Contact
 * **GitHub:** [@RaulC0007](https://github.com/RaulC0007)
-* **LinkedIn:** *(agrega aquí tu enlace)*
+* **LinkedIn:** [Cristhian Raúl Cabrera González](https://www.linkedin.com/in/cristhian-raul-cabrera-gonzalez-0bb2b2181)
 
